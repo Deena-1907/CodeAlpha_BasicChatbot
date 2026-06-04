@@ -16,6 +16,7 @@ while True:
 
     elif user_input == "bye":
         print("Bot: Goodbye!")
+        input("Press Enter to exit...")
         break
 
     else:
